@@ -41,16 +41,22 @@ Welcome to the Event Lottery System Application wiki! This mobile application is
       </tr>
     </tbody>
   </table>
-
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meetings</title>
+</head>
 <body>
     <h1>Meetings</h1>
-    <p>[Meeting 1](https://github.com/CMPUT301F24nocode/nocode-events/wiki/Meeting-Minutes-1-%E2%80%90-October-10,-2024)/p>
+    <p><a href="https://github.com/CMPUT301F24nocode/nocode-events/wiki/Meeting-Minutes-1-%E2%80%90-October-10,-2024">Meeting 1</a></p>
+
+    <!-- Add your meeting details here -->
+
+    <h2>Project Milestones</h2>
+    <ul>
+        <li><a href="https://github.com/CMPUT301F24nocode/nocode-events/tree/main/doc">Team Members</a></li>
+    </ul>
 </body>
+</html>
 
-
-<!-- Add your meeting details here -->
-
-# Project Milestones
-
-- [team members](https://github.com/CMPUT301F24nocode/nocode-events/tree/main/doc)
 
