@@ -4,5 +4,5 @@
 - Keep track of questions to be asked!
 - We assigned work among ourselves for **Project Part 2**:
   - **Prabhjot**, **Rik**, and **Aryan** were tasked with storyboarding.
-  - **Rik**, **Fuad**, and **Kaustav** were tasked with designing CRC.
+  - **Kanishk**, **Fuad**, and **Kaustav** were tasked with designing CRC.
 - All were tasked with setting up and using the GitHub repository.
