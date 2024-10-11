@@ -42,10 +42,8 @@ Welcome to the Event Lottery System Application wiki! This mobile application is
     </tbody>
   </table>
 <!DOCTYPE html>
+
 <html>
-<head>
-    <title>Meetings</title>
-</head>
 <body>
     <h1>Meetings</h1>
     <p><a href="https://github.com/CMPUT301F24nocode/nocode-events/wiki/Meeting-Minutes-1-%E2%80%90-October-10,-2024">Meeting 1</a></p>
