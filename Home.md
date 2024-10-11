@@ -46,3 +46,16 @@ Welcome to the Event Lottery System Application wiki! This mobile application is
 </body>
 </html>
 
+## Meetings:
+
+<!-- Add your meeting details here -->
+
+## Project Milestones:
+
+<ul>
+  <li>**Part 1**: team.txt (in our old repository)</li>
+  <li>**Part 2**: Implementation of core functionality</li>
+  <li>**Part 3**: Adding event registration and lottery features</li>
+  <li>**Part 4**: Testing and final deployment</li>
+</ul>
+
