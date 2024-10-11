@@ -51,9 +51,6 @@ Welcome to the Event Lottery System Application wiki! This mobile application is
 # Project Milestones
 
 <ul>
-  <li>team.txt (in our old repository)</li>
-  <li>Implementation of core functionality</li>
-  <li>Adding event registration and lottery features</li>
-  <li>Testing and final deployment</li>
+  <li>[team names](https://github.com/CMPUT301F24nocode/nocode-events/tree/main/doc)</li>
 </ul>
 
