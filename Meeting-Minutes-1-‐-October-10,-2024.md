@@ -1,7 +1,6 @@
 # Takeaways
 
-- Document your meeting minutes, along with questions asked and solved.
-- Keep track of questions to be asked!
+- **Product backlog** was done by all the members of team. 
 - We assigned work among ourselves for **Project Part 2**:
   - **Prabhjot**, **Rik**, and **Aryan** were tasked with storyboarding.
   - **Kanishk**, **Fuad**, and **Kaustav** were tasked with designing CRC.
