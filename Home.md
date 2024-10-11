@@ -43,9 +43,6 @@ Welcome to the Event Lottery System Application wiki! This mobile application is
   </table>
 
   <html>
-<head>
-    <title>Meetings</title>
-</head>
 <body>
     <h1>Meetings</h1>
     <p>Meeting 1: Discussion on Project Plan</p>
