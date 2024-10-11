@@ -1,1 +1,5 @@
-Welcome to the nocode-events wiki!
+# Entrant/User
+
+# Organizer
+
+# Admin
