@@ -42,12 +42,11 @@ Welcome to the Event Lottery System Application wiki! This mobile application is
     </tbody>
   </table>
 
-  <html>
 <body>
     <h1>Meetings</h1>
-    <p>Meeting 1: Discussion on Project Plan</p>
+    <p>Meeting 1</p>
 </body>
-</html>
+
 
 <!-- Add your meeting details here -->
 
