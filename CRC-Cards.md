@@ -163,8 +163,6 @@
 </head>
 <body>
 
-<h1>CRC Cards Breakdown</h1>
-
 <h2>Pooling System</h2>
 <table border="1" cellpadding="10" cellspacing="0">
   <thead>
