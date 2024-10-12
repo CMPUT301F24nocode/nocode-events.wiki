@@ -1,10 +1,4 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <title>CRC Cards</title>
-</head>
-<body>
-  <h1>CRC Cards</h1>
+
 
   <h2>Entrant User Stories</h2>
   <table border="1" cellpadding="10" cellspacing="0">
