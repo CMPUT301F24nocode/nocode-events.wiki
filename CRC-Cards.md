@@ -154,7 +154,7 @@
   </tbody>
 </table>
 
-<h1>CRC Cards Overview</h1>
+<h1>Features</h1>
 
 <h2>QR Code Scanning (QRS Class)</h2>
 <table border="1" cellpadding="10" cellspacing="0">
