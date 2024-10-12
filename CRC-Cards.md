@@ -1,134 +1,163 @@
-# User Stories Documentation
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CRC Cards</title>
+</head>
+<body>
+  <h1>CRC Cards</h1>
 
-This documentation outlines the user stories for the application, categorized by role and presented in a class-based structure.
+  <h2>Entrant User Stories</h2>
+  <table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Class Name</th>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>EntrantJoinWaitlist (EJW)</td>
+        <td>Join the waiting list for an event.<br>Leave the waiting list for an event.</td>
+        <td>Event class, Notification class</td>
+      </tr>
+      <tr>
+        <td>EntrantProfileInfo (EPI)</td>
+        <td>Provide personal information.<br>Update profile information.</td>
+        <td>User class, Database class</td>
+      </tr>
+      <tr>
+        <td>EntrantProfilePicture (EPP)</td>
+        <td>Upload a profile picture.<br>Remove a profile picture.<br>Generate a picture from the profile name.</td>
+        <td>Image class, User class</td>
+      </tr>
+      <tr>
+        <td>EntrantNotifications (EN)</td>
+        <td>Send notifications for winning/losing the lottery.<br>Opt-out of notifications.</td>
+        <td>Notification service, Event class</td>
+      </tr>
+      <tr>
+        <td>EntrantLotteryChance (ELC)</td>
+        <td>Manage chances of being chosen from the waiting list.<br>Accept/decline invitations.</td>
+        <td>Event class, Notification class</td>
+      </tr>
+      <tr>
+        <td>EntrantEventDetails (EED)</td>
+        <td>View event details via QR code.<br>Sign up for events via QR code.</td>
+        <td>QR code class, Event class</td>
+      </tr>
+      <tr>
+        <td>EntrantDeviceID (EDI)</td>
+        <td>Identify user by device.</td>
+        <td>Authentication class</td>
+      </tr>
+      <tr>
+        <td>EntrantGeoWarning (EGW)</td>
+        <td>Warn about geolocation requirements.</td>
+        <td>Event class</td>
+      </tr>
+    </tbody>
+  </table>
 
-## Entrant User Stories
+  <h2>Organizer User Stories</h2>
+  <table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Class Name</th>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>OrganizerEventManagement (OEM)</td>
+        <td>Create new events with unique QR codes.<br>Manage facility profiles.</td>
+        <td>Event class, QR code class</td>
+      </tr>
+      <tr>
+        <td>OrganizerEntrantManagement (OEM)</td>
+        <td>View entrants who joined the event waiting list.<br>See map locations of entrants.</td>
+        <td>Entrant class, Map service</td>
+      </tr>
+      <tr>
+        <td>OrganizerGeolocationControl (OGC)</td>
+        <td>Enable/disable geolocation requirements.</td>
+        <td>Event class</td>
+      </tr>
+      <tr>
+        <td>OrganizerEventPoster (OEP)</td>
+        <td>Upload and update event posters.</td>
+        <td>Image class</td>
+      </tr>
+      <tr>
+        <td>OrganizerNotificationManagement (ONM)</td>
+        <td>Notify chosen entrants and send mass notifications.</td>
+        <td>Notification service</td>
+      </tr>
+      <tr>
+        <td>OrganizerEntrantList (OEL)</td>
+        <td>View lists of chosen, cancelled, and enrolled entrants.</td>
+        <td>Entrant class, Event class</td>
+      </tr>
+      <tr>
+        <td>OrganizerSamplingSystem (OSS)</td>
+        <td>Sample attendees for registration.<br>Manage replacement applicants.</td>
+        <td>Entrant class</td>
+      </tr>
+    </tbody>
+  </table>
 
-### Class Name: **EntrantJoinWaitlist (EJW)**
-- **Responsibilities:**
-  - Join the waiting list for an event.
-  - Leave the waiting list for an event.
-- **Collaborators:** Event class, Notification class
-
-### Class Name: **EntrantProfileInfo (EPI)**
-- **Responsibilities:**
-  - Provide personal information.
-  - Update profile information.
-- **Collaborators:** User class, Database class
-
-### Class Name: **EntrantProfilePicture (EPP)**
-- **Responsibilities:**
-  - Upload a profile picture.
-  - Remove a profile picture.
-  - Generate a picture from the profile name.
-- **Collaborators:** Image class, User class
-
-### Class Name: **EntrantNotifications (EN)**
-- **Responsibilities:**
-  - Send notifications for winning/losing the lottery.
-  - Opt-out of notifications.
-- **Collaborators:** Notification service, Event class
-
-### Class Name: **EntrantLotteryChance (ELC)**
-- **Responsibilities:**
-  - Manage chances of being chosen from the waiting list.
-  - Accept/decline invitations.
-- **Collaborators:** Event class, Notification class
-
-### Class Name: **EntrantEventDetails (EED)**
-- **Responsibilities:**
-  - View event details via QR code.
-  - Sign up for events via QR code.
-- **Collaborators:** QR code class, Event class
-
-### Class Name: **EntrantDeviceID (EDI)**
-- **Responsibilities:**
-  - Identify user by device.
-- **Collaborators:** Authentication class
-
-### Class Name: **EntrantGeoWarning (EGW)**
-- **Responsibilities:**
-  - Warn about geolocation requirements.
-- **Collaborators:** Event class
-
-## Organizer User Stories
-
-### Class Name: **OrganizerEventManagement (OEM)**
-- **Responsibilities:**
-  - Create new events with unique QR codes.
-  - Manage facility profiles.
-- **Collaborators:** Event class, QR code class
-
-### Class Name: **OrganizerEntrantManagement (OEM)**
-- **Responsibilities:**
-  - View entrants who joined the event waiting list.
-  - See map locations of entrants.
-- **Collaborators:** Entrant class, Map service
-
-### Class Name: **OrganizerGeolocationControl (OGC)**
-- **Responsibilities:**
-  - Enable/disable geolocation requirements.
-- **Collaborators:** Event class
-
-### Class Name: **OrganizerEventPoster (OEP)**
-- **Responsibilities:**
-  - Upload and update event posters.
-- **Collaborators:** Image class
-
-### Class Name: **OrganizerNotificationManagement (ONM)**
-- **Responsibilities:**
-  - Notify chosen entrants and send mass notifications.
-- **Collaborators:** Notification service
-
-### Class Name: **OrganizerEntrantList (OEL)**
-- **Responsibilities:**
-  - View lists of chosen, cancelled, and enrolled entrants.
-- **Collaborators:** Entrant class, Event class
-
-### Class Name: **OrganizerSamplingSystem (OSS)**
-- **Responsibilities:**
-  - Sample attendees for registration.
-  - Manage replacement applicants.
-- **Collaborators:** Entrant class
-
-## Admin User Stories
-
-### Class Name: **AdminEventControl (AEC)**
-- **Responsibilities:**
-  - Remove events.
-- **Collaborators:** Event class
-
-### Class Name: **AdminProfileControl (APC)**
-- **Responsibilities:**
-  - Remove user profiles.
-- **Collaborators:** User class
-
-### Class Name: **AdminImageControl (AIC)**
-- **Responsibilities:**
-  - Remove images.
-- **Collaborators:** Image class
-
-### Class Name: **AdminQRControl (AQC)**
-- **Responsibilities:**
-  - Remove hashed QR code data.
-- **Collaborators:** QR code class
-
-### Class Name: **AdminEventBrowser (AEB)**
-- **Responsibilities:**
-  - Browse events.
-- **Collaborators:** Event class
-
-### Class Name: **AdminProfileBrowser (APB)**
-- **Responsibilities:**
-  - Browse user profiles.
-- **Collaborators:** User class
-
-### Class Name: **AdminImageBrowser (AIB)**
-- **Responsibilities:**
-  - Browse images.
-- **Collaborators:** Image class
-
-### Class Name: **AdminFacilityControl (AFC)**
-- **Responsibilities:**
-  - Remove facilities violating app policy.
-- **Collaborators:** Facility class
+  <h2>Admin User Stories</h2>
+  <table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+      <tr>
+        <th>Class Name</th>
+        <th>Responsibilities</th>
+        <th>Collaborators</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>AdminEventControl (AEC)</td>
+        <td>Remove events.</td>
+        <td>Event class</td>
+      </tr>
+      <tr>
+        <td>AdminProfileControl (APC)</td>
+        <td>Remove user profiles.</td>
+        <td>User class</td>
+      </tr>
+      <tr>
+        <td>AdminImageControl (AIC)</td>
+        <td>Remove images.</td>
+        <td>Image class</td>
+      </tr>
+      <tr>
+        <td>AdminQRControl (AQC)</td>
+        <td>Remove hashed QR code data.</td>
+        <td>QR code class</td>
+      </tr>
+      <tr>
+        <td>AdminEventBrowser (AEB)</td>
+        <td>Browse events.</td>
+        <td>Event class</td>
+      </tr>
+      <tr>
+        <td>AdminProfileBrowser (APB)</td>
+        <td>Browse user profiles.</td>
+        <td>User class</td>
+      </tr>
+      <tr>
+        <td>AdminImageBrowser (AIB)</td>
+        <td>Browse images.</td>
+        <td>Image class</td>
+      </tr>
+      <tr>
+        <td>AdminFacilityControl (AFC)</td>
+        <td>Remove facilities violating app policy.</td>
+        <td>Facility class</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
