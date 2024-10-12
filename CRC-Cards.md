@@ -11,17 +11,17 @@
     </thead>
     <tbody>
       <tr>
-        <td>EntrantJoinWaitlist (EJW)</td>
+        <td>EntrantJoinWaitlist</td>
         <td>Join the waiting list for an event.<br>Leave the waiting list for an event.</td>
         <td>Event class, Notification class</td>
       </tr>
       <tr>
-        <td>EntrantProfileInfo (EPI)</td>
+        <td>EntrantProfileInfo</td>
         <td>Provide personal information.<br>Update profile information.</td>
         <td>User class, Database class</td>
       </tr>
       <tr>
-        <td>EntrantProfilePicture (EPP)</td>
+        <td>EntrantProfilePicture</td>
         <td>Upload a profile picture.<br>Remove a profile picture.<br>Generate a picture from the profile name.</td>
         <td>Image class, User class</td>
       </tr>
