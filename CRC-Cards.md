@@ -153,3 +153,205 @@
     </tr>
   </tbody>
 </table>
+
+<h1>CRC Cards Overview</h1>
+
+<h2>QR Code Scanning (QRS Class)</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>QRCodeScanner</td>
+      <td>Scan QR codes to view event details.<br>Allow entrants to join waiting lists via QR code.</td>
+      <td>Event class, Entrant class, Notification class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Firebase Integration (FirebaseManager Class)</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>FirebaseManager</td>
+      <td>Store event details and attendee lists in Firebase.<br>Update real-time check-in statuses for events.</td>
+      <td>Event class, Attendee class, Notification class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Multi-User Interaction (UserRoleManager Class)</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>UserRoleManager</td>
+      <td>Manage different roles for entrants, organizers, and admins.<br>Grant special privileges based on user roles.</td>
+      <td>User class, Authentication class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Image Upload (ImageUploader Class)</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ImageUploader</td>
+      <td>Allow event organizers to upload event poster images.<br>Manage image storage and retrieval.</td>
+      <td>Organizer class, Image class, FirebaseManager class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Geolocation Verification (GeolocationVerifier Class) - Optional</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GeolocationVerifier</td>
+      <td>Verify the location of users joining the waiting list.<br>Provide options to enable/disable geolocation verification.</td>
+      <td>Event class, Entrant class, Device class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Additional Supporting Classes</h2>
+
+<h3>Notification Service Class</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NotificationService</td>
+      <td>Send notifications to users about events, status changes, and invitations.</td>
+      <td>Entrant class, Organizer class, Event class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Event Class</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Event</td>
+      <td>Handle event details.<br>Manage the list of participants, waiting lists, and event status.</td>
+      <td>Entrant class, Organizer class, QRCodeScanner, FirebaseManager</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Entrant Class</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Entrant</td>
+      <td>Manage entrant details.<br>Handle interaction with events, QR codes, and waiting lists.</td>
+      <td>Event class, User class, Device class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>User Class</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>User</td>
+      <td>Manage general user information.<br>Handle user profiles, authentication, and role management.</td>
+      <td>Authentication class, Entrant class, Organizer class, Admin class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Authentication Class</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Authentication</td>
+      <td>Handle user login and access control.<br>Authenticate user devices and manage sessions.</td>
+      <td>User class, FirebaseManager, Device class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Device Class</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Device</td>
+      <td>Handle device identification for users.<br>Provide geolocation services if required.</td>
+      <td>Entrant class, GeolocationVerifier, Authentication class</td>
+    </tr>
+  </tbody>
+</table>
