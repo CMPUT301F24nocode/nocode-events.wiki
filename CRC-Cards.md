@@ -187,7 +187,7 @@
     <tr>
       <td>FirebaseManager</td>
       <td>Store event details and attendee lists in Firebase.<br>Update real-time check-in statuses for events.</td>
-      <td>Event class, Attendee class, Notification class</td>
+      <td>Event class, Attendee class, Notification</td>
     </tr>
   </tbody>
 </table>
@@ -266,6 +266,42 @@
   </tbody>
 </table>
 
+<h3>LogManager</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Event</td>
+      <td>Manage logs for actions taken by admin, organizers, and entrants.</td>
+      <td>Admin class, Event class, Entrant class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>LotteryManager</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Event</td>
+      <td>Handle lottery selection process for events, manage invitation statuses.</td>
+      <td>Event class, Entrant class, Organizer class</td>
+    </tr>
+  </tbody>
+</table>
+
 <h3>Event Class</h3>
 <table border="1" cellpadding="10" cellspacing="0">
   <thead>
@@ -279,7 +315,7 @@
     <tr>
       <td>Event</td>
       <td>Handle event details.<br>Manage the list of participants, waiting lists, and event status.</td>
-      <td>Entrant class, Organizer class, QRCodeScanner, FirebaseManager</td>
+      <td>Entrant class, Organizer class, QR code, FirebaseManager</td>
     </tr>
   </tbody>
 </table>
@@ -297,7 +333,7 @@
     <tr>
       <td>Entrant</td>
       <td>Manage entrant details.<br>Handle interaction with events, QR codes, and waiting lists.</td>
-      <td>Event class, User class, Device class</td>
+      <td>Event class, Device class, Notification</td>
     </tr>
   </tbody>
 </table>
@@ -333,7 +369,7 @@
     <tr>
       <td>Authentication</td>
       <td>Handle user login and access control.<br>Authenticate user devices and manage sessions.</td>
-      <td>User class, FirebaseManager, Device class</td>
+      <td>User class, FirebaseManager, Entrant class</td>
     </tr>
   </tbody>
 </table>
@@ -351,7 +387,7 @@
     <tr>
       <td>Device</td>
       <td>Handle device identification for users.<br>Provide geolocation services if required.</td>
-      <td>Entrant class, GeolocationVerifier, Authentication class</td>
+      <td>Entrant class, Geolocation class, Authentication class</td>
     </tr>
   </tbody>
 </table>
