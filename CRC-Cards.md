@@ -1,4 +1,3 @@
-<h1>CRC Cards Overview</h1>
 
 <h2>Entrant User Stories</h2>
 <table border="1" cellpadding="10" cellspacing="0">
