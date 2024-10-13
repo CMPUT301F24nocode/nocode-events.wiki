@@ -33,7 +33,7 @@
     <tr>
       <td>EntrantLotteryChance (ELC)</td>
       <td>Manage chances of being chosen from the waiting list.<br>Accept/decline invitations.</td>
-      <td>Event class, Notification class</td>
+      <td>Event class, Notification service class</td>
     </tr>
     <tr>
       <td>EntrantEventDetails (EED)</td>
@@ -48,7 +48,7 @@
     <tr>
       <td>EntrantGeoWarning (EGW)</td>
       <td>Warn about geolocation requirements.</td>
-      <td>Event class</td>
+      <td>Geolocation class, Event class</td>
     </tr>
   </tbody>
 </table>
@@ -71,22 +71,22 @@
     <tr>
       <td>OrganizerEntrantManagement (OEM)</td>
       <td>View entrants who joined the event waiting list.<br>See map locations of entrants.</td>
-      <td>Entrant class, Map service</td>
+      <td>Entrant class, Geolocation</td>
     </tr>
     <tr>
       <td>OrganizerGeolocationControl (OGC)</td>
       <td>Enable/disable geolocation requirements.</td>
-      <td>Event class</td>
+      <td>Geolocation class, Event class</td>
     </tr>
     <tr>
       <td>OrganizerEventPoster (OEP)</td>
       <td>Upload and update event posters.</td>
-      <td>Image class</td>
+      <td>Image class, Event class</td>
     </tr>
     <tr>
       <td>OrganizerNotificationManagement (ONM)</td>
       <td>Notify chosen entrants and send mass notifications.</td>
-      <td>Notification service</td>
+      <td>Notification service, Entrant class</td>
     </tr>
     <tr>
       <td>OrganizerEntrantList (OEL)</td>
@@ -96,7 +96,7 @@
     <tr>
       <td>OrganizerSamplingSystem (OSS)</td>
       <td>Sample attendees for registration.<br>Manage replacement applicants.</td>
-      <td>Entrant class</td>
+      <td>Entrant class, Event Class</td>
     </tr>
   </tbody>
 </table>
