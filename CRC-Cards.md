@@ -10,7 +10,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>EntrantJoinWaitlist (EJW)</td>
+      <td>EntrantJoinWaitlist</td>
       <td>Join the waiting list for an event.<br>Leave the waiting list for an event.</td>
       <td>Event class, Notification class</td>
     </tr>
