@@ -419,7 +419,7 @@
   </tbody>
 </table>
 
-<h3>Settings</h3>
+<h3>Settings Class</h3>
 <table border="1" cellpadding="10" cellspacing="0">
   <thead>
     <tr>
@@ -437,7 +437,7 @@
   </tbody>
 </table>
 
-<h3>Search</h3>
+<h3>Search Class</h3>
 <table border="1" cellpadding="10" cellspacing="0">
   <thead>
     <tr>
@@ -455,7 +455,7 @@
   </tbody>
 </table>
 
-<h3>Share</h3>
+<h3>Share Class</h3>
 <table border="1" cellpadding="10" cellspacing="0">
   <thead>
     <tr>
@@ -473,7 +473,7 @@
   </tbody>
 </table>
 
-<h3>User Feedback/Contact</h3>
+<h3>User Feedback/Contact Class</h3>
 <table border="1" cellpadding="10" cellspacing="0">
   <thead>
     <tr>
@@ -491,7 +491,7 @@
   </tbody>
 </table>
 
-<h3>Error Handling</h3>
+<h3>Error Handling Class</h3>
 <table border="1" cellpadding="10" cellspacing="0">
   <thead>
     <tr>
