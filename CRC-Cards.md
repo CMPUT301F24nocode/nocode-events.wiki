@@ -15,37 +15,37 @@
       <td>Event class, Notification class</td>
     </tr>
     <tr>
-      <td>EntrantProfileInfo (EPI)</td>
+      <td>EntrantProfileInfo</td>
       <td>Provide personal information.<br>Update profile information.</td>
       <td>User class, Database class</td>
     </tr>
     <tr>
-      <td>EntrantProfilePicture (EPP)</td>
+      <td>EntrantProfilePicture</td>
       <td>Upload a profile picture.<br>Remove a profile picture.<br>Generate a picture from the profile name.</td>
       <td>Image class, User class</td>
     </tr>
     <tr>
-      <td>EntrantNotifications (EN)</td>
+      <td>EntrantNotifications</td>
       <td>Send notifications for winning/losing the lottery.<br>Opt-out of notifications.</td>
       <td>Notification service, Event class</td>
     </tr>
     <tr>
-      <td>EntrantLotteryChance (ELC)</td>
+      <td>EntrantLotteryChance</td>
       <td>Manage chances of being chosen from the waiting list.<br>Accept/decline invitations.</td>
       <td>Event class, Notification service class</td>
     </tr>
     <tr>
-      <td>EntrantEventDetails (EED)</td>
+      <td>EntrantEventDetails</td>
       <td>View event details via QR code.<br>Sign up for events via QR code.</td>
       <td>QR code class, Event class</td>
     </tr>
     <tr>
-      <td>EntrantDeviceID (EDI)</td>
+      <td>EntrantDeviceID</td>
       <td>Identify user by device.</td>
       <td>Authentication class</td>
     </tr>
     <tr>
-      <td>EntrantGeoWarning (EGW)</td>
+      <td>EntrantGeoWarning</td>
       <td>Warn about geolocation requirements.</td>
       <td>Geolocation class, Event class</td>
     </tr>
@@ -63,37 +63,37 @@
   </thead>
   <tbody>
     <tr>
-      <td>OrganizerEventManagement (OEM)</td>
+      <td>OrganizerEventManagement</td>
       <td>Create new events with unique QR codes.<br>Manage facility profiles.</td>
       <td>Event class, QR code class</td>
     </tr>
     <tr>
-      <td>OrganizerEntrantManagement (OEM)</td>
+      <td>OrganizerEntrantManagement</td>
       <td>View entrants who joined the event waiting list.<br>See map locations of entrants.</td>
       <td>Entrant class, Geolocation</td>
     </tr>
     <tr>
-      <td>OrganizerGeolocationControl (OGC)</td>
+      <td>OrganizerGeolocationControl</td>
       <td>Enable/disable geolocation requirements.</td>
       <td>Geolocation class, Event class</td>
     </tr>
     <tr>
-      <td>OrganizerEventPoster (OEP)</td>
+      <td>OrganizerEventPoster</td>
       <td>Upload and update event posters.</td>
       <td>Image class, Event class</td>
     </tr>
     <tr>
-      <td>OrganizerNotificationManagement (ONM)</td>
+      <td>OrganizerNotificationManagement</td>
       <td>Notify chosen entrants and send mass notifications.</td>
       <td>Notification service, Entrant class</td>
     </tr>
     <tr>
-      <td>OrganizerEntrantList (OEL)</td>
+      <td>OrganizerEntrantList</td>
       <td>View lists of chosen, cancelled, and enrolled entrants.</td>
       <td>Entrant class, Event class</td>
     </tr>
     <tr>
-      <td>OrganizerSamplingSystem (OSS)</td>
+      <td>OrganizerSamplingSystem</td>
       <td>Sample attendees for registration.<br>Manage replacement applicants.</td>
       <td>Entrant class, Event Class</td>
     </tr>
@@ -111,42 +111,42 @@
   </thead>
   <tbody>
     <tr>
-      <td>AdminEventControl (AEC)</td>
+      <td>AdminEventControl</td>
       <td>Remove events.</td>
       <td>Event class</td>
     </tr>
     <tr>
-      <td>AdminProfileControl (APC)</td>
+      <td>AdminProfileControl</td>
       <td>Remove user profiles.</td>
       <td>User class</td>
     </tr>
     <tr>
-      <td>AdminImageControl (AIC)</td>
+      <td>AdminImageControl</td>
       <td>Remove images.</td>
       <td>Image class</td>
     </tr>
     <tr>
-      <td>AdminQRControl (AQC)</td>
+      <td>AdminQRControl</td>
       <td>Remove hashed QR code data.</td>
       <td>QR code class</td>
     </tr>
     <tr>
-      <td>AdminEventBrowser (AEB)</td>
+      <td>AdminEventBrowser</td>
       <td>Browse events.</td>
       <td>Event class</td>
     </tr>
     <tr>
-      <td>AdminProfileBrowser (APB)</td>
+      <td>AdminProfileBrowser</td>
       <td>Browse user profiles.</td>
       <td>User class</td>
     </tr>
     <tr>
-      <td>AdminImageBrowser (AIB)</td>
+      <td>AdminImageBrowser</td>
       <td>Browse images.</td>
       <td>Image class</td>
     </tr>
     <tr>
-      <td>AdminFacilityControl (AFC)</td>
+      <td>AdminFacilityControl</td>
       <td>Remove facilities violating app policy.</td>
       <td>Facility class</td>
     </tr>
