@@ -257,8 +257,18 @@
   <tbody>
     <tr>
       <td>QRCodeSaver</td>
-      <td>Allow users to save event QR codes for future use.</td>
-      <td>Event class, User class, QRCodeScanner</td>
+      <td>Save QR codes for events locally or in the cloud. Allow users to access previously scanned QR codes.</td>
+      <td>FirebaseManager class, User class, QRCodeScanner class</td>
+    </tr>
+    <tr>
+      <td>QRCodeStorage</td>
+      <td>Manage storage and retrieval of saved QR codes.</td>
+      <td>User class, QRCodeSaver class</td>
+    </tr>
+    <tr>
+      <td>SavedQRDisplay</td>
+      <td>Display saved QR codes for quick event access.</td>
+      <td>Event class, User class, QRCodeScanner class</td>
     </tr>
   </tbody>
 </table>
