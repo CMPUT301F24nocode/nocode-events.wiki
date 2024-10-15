@@ -245,6 +245,24 @@
   </tbody>
 </table>
 
+<h2>Save QR Codes</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>QRCodeSaver</td>
+      <td>Allow users to save event QR codes for future use.</td>
+      <td>Event class, User class, QRCodeScanner</td>
+    </tr>
+  </tbody>
+</table>
+
 <h2>Additional Supporting Classes</h2>
 
 <h3>Notification Service Class</h3>
@@ -390,3 +408,95 @@
     </tr>
   </tbody>
 </table>
+
+<h3>Settings</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SettingsManager</td>
+      <td>Allow users to adjust app settings like notifications, privacy, and geolocation preferences.</td>
+      <td>User class, NotificationService, Geolocation class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Search</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SearchManager</td>
+      <td>Enable users to search for events, users, and facilities within the app.</td>
+      <td>Event class, User class, Facility class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Share</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ShareManager</td>
+      <td>Allow users to share event details and QR codes with other users or social media platforms.</td>
+      <td>Event class, QRCodeScanner, User class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>User Feedback/Contact</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>FeedbackManager</td>
+      <td>Allow users to provide feedback on the app, report bugs, or contact support.</td>
+      <td>User class, NotificationService</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Error Handling</h3>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Class Name</th>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ErrorHandler</td>
+      <td>Handle app errors and ensure the app continues running smoothly.</td>
+      <td>User class, Event class, Organizer class, FirebaseManager</td>
+    </tr>
+  </tbody>
+</table>
+
+
