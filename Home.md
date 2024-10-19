@@ -50,6 +50,6 @@ Welcome to the Event Lottery System Application wiki! This mobile application is
 
 ## Project Milestones
 - [Team Members](https://github.com/CMPUT301F24nocode/nocode-events/tree/main/doc)
-- [Product Backlog](https://github.com/CMPUT301F24nocode/nocode-events/wiki/Product-Backlog)
+- [Product Backlog](https://github.com/orgs/CMPUT301F24nocode/projects/2)
 
 
