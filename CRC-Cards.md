@@ -80,4 +80,44 @@
   </tbody>
 </table>
 
+<h2>Authentication Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Handle user login and session management</td>
+      <td>User class, Device class</td>
+    </tr>
+    <tr>
+      <td>Authenticate devices</td>
+      <td>Device class, Entrant class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Device Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Identify users by device</td>
+      <td>Entrant class, GeolocationVerifier class</td>
+    </tr>
+    <tr>
+      <td>Provide geolocation services when required</td>
+      <td>Entrant class, Authentication class</td>
+    </tr>
+  </tbody>
+</table>
+
 
