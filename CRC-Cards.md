@@ -12,63 +12,50 @@
     <tr>
       <td>Join the waiting list for an event.</td>
       <td>Event class, NotificationService</td>
+    </tr>
+    <tr>
       <td>Leave the waiting list for an event</td>
       <td>Event class</td>
+    </tr>
+    <tr>
       <td>Provide personal information (name, email, phone)</td>
       <td>User class, Database class</td>
+    </tr>
+    <tr>
       <td>Update profile information</td>
       <td>User class, Database class</td>
+    </tr>
+    <tr>
       <td>Upload a profile picture</td>
       <td>ImageUploader class</td>
+    </tr>
+    <tr>
       <td>Remove a profile picture</td>
       <td>ImageUploader class</td>
+    </tr>
+    <tr>
       <td>Receive notification for lottery result (win/lose)</td>
       <td>NotificationService, Event class</td>
+    </tr>
+    <tr>
       <td>Accept/decline invitation to sign up</td>
       <td>Event class, NotificationService</td>
+    </tr>
+    <tr>
       <td>View event details by scanning QR code</td>
       <td>QRCodeScanner class, Event class</td>
+    </tr>
+    <tr>
       <td>View event details by scanning QR code</td>
       <td>QRCodeScanner class, Event class</td>
+    </tr>
+    <tr>
       <td>Be identified by device</td>
       <td>Device class</td>
+    </tr>
+    <tr>
       <td>View warning before joining a geolocation-based event</td>
       <td>GeolocationVerifier class, Event class</td>
-    </tr>
-    <tr>
-      <td>EntrantProfileInfo</td>
-      <td>Provide personal information.<br>Update profile information.</td>
-      <td>User class, Database class</td>
-    </tr>
-    <tr>
-      <td>EntrantProfilePicture</td>
-      <td>Upload a profile picture.<br>Remove a profile picture.<br>Generate a picture from the profile name.</td>
-      <td>Image class, User class</td>
-    </tr>
-    <tr>
-      <td>EntrantNotifications</td>
-      <td>Send notifications for winning/losing the lottery.<br>Opt-out of notifications.</td>
-      <td>Notification service, Event class</td>
-    </tr>
-    <tr>
-      <td>EntrantLotteryChance</td>
-      <td>Manage chances of being chosen from the waiting list.<br>Accept/decline invitations.</td>
-      <td>Event class, Notification service class</td>
-    </tr>
-    <tr>
-      <td>EntrantEventDetails</td>
-      <td>View event details via QR code.<br>Sign up for events via QR code.</td>
-      <td>QR code class, Event class</td>
-    </tr>
-    <tr>
-      <td>EntrantDeviceID</td>
-      <td>Identify user by device.</td>
-      <td>Authentication class</td>
-    </tr>
-    <tr>
-      <td>EntrantGeoWarning</td>
-      <td>Warn about geolocation requirements.</td>
-      <td>Geolocation class, Event class</td>
     </tr>
   </tbody>
 </table>
