@@ -1,5 +1,5 @@
 
-<h1>USER</h1>
+<h1>User</h1>
 <h2>Entrant Class</h2>
 <table border="1" cellpadding="10" cellspacing="0">
   <thead>
@@ -56,6 +56,26 @@
     <tr>
       <td>View warning before joining a geolocation-based event</td>
       <td>GeolocationVerifier class, Event class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>User Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Manage general user information (name, email, roles)</td>
+      <td>Authentication class</td>
+    </tr>
+    <tr>
+      <td>Handle user profiles, authentication, and role management</td>
+      <td>Authentication class, Admin class</td>
     </tr>
   </tbody>
 </table>
