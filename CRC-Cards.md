@@ -168,7 +168,7 @@
     </tr>
     <tr>
       <td>View cancelled participants</td>
-      <td>View cancelled participants</td>
+      <td>Event class</td>
     </tr>
   </tbody>
 </table>
