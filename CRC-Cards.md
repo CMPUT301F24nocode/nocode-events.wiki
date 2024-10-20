@@ -73,6 +73,10 @@
       <td>Handle user profiles, authentication, and role management</td>
       <td>Authentication class, Admin class</td>
     </tr>
+    <tr>
+      <td>Assign user roles (admin or regular user)</td>
+      <td>Admin class</td>
+    </tr>
   </tbody>
 </table>
 
