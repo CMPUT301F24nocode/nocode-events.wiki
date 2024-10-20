@@ -343,9 +343,10 @@
     <tr>
       <td>Allow event organizers to upload event posters</td>
       <td>Organizer class, Event class</td>
+    </tr>
+    <tr>
       <td>Manage image storage and retrieval</td>
       <td>FirebaseManager</td>
-    </tr>
     </tr>
   </tbody>
 </table>
