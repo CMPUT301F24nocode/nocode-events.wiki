@@ -231,3 +231,122 @@
   </tbody>
 </table>
 
+<h1>Admin</h1>
+<h2>Admin Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Remove events</td>
+      <td>Event class</td>
+    </tr>
+    <tr>
+      <td>Remove user profiles</td>
+      <td>User class</td>
+    </tr>
+    <tr>
+      <td>Remove images</td>
+      <td>Image class</td>
+    </tr>
+    <tr>
+      <td>Remove hashed QR code data</td>
+      <td>QRCodeStorage</td>
+    </tr>
+    <tr>
+      <td>Browse events</td>
+      <td>Event class</td>
+    </tr>
+    <tr>
+      <td>Browse user profiles</td>
+      <td>User class</td>
+    </tr>
+    <tr>
+      <td>Browse images</td>
+      <td>Image class</td>
+    </tr>
+    <tr>
+      <td>Remove facilities violating app policy</td>
+      <td>Facility class</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>NotificationService Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Send notifications to entrants (win/lose, event changes)</td>
+      <td>Entrant class, Organizer class</td>
+      <td>Send notifications to admins about event status</td>
+      <td>Admin class, Event class</td>
+    </tr>
+    </tr>
+  </tbody>
+</table>
+
+<h2>FirebaseManager Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Store event details and waiting list in Firebase</td>
+      <td>Event class, Entrant class</td>
+      <td>Manage real-time updates for event status and attendance</td>
+      <td>Event class</td>
+    </tr>
+    </tr>
+  </tbody>
+</table>
+
+<h2>SettingsManager Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Adjust app settings (notifications, privacy, geolocation)</td>
+      <td>User class, NotificationService</td>
+    </tr>
+    </tr>
+  </tbody>
+</table>
+
+<h2>SettingsManager Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Allow event organizers to upload event posters</td>
+      <td>Organizer class, Event class</td>
+      <td>Manage image storage and retrieval</td>
+      <td>FirebaseManager</td>
+    </tr>
+    </tr>
+  </tbody>
+</table>
+
