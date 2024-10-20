@@ -331,7 +331,7 @@
   </tbody>
 </table>
 
-<h2>SettingsManager Class</h2>
+<h2>ImageUploader Class</h2>
 <table border="1" cellpadding="10" cellspacing="0">
   <thead>
     <tr>
