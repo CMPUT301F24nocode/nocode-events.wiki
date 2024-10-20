@@ -1,18 +1,39 @@
 
-<h2>Entrant User Stories</h2>
+<h1>USER</h1>
+<h2>Entrant Class</h2>
 <table border="1" cellpadding="10" cellspacing="0">
   <thead>
     <tr>
-      <th>Class Name</th>
       <th>Responsibilities</th>
       <th>Collaborators</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>EntrantJoinWaitlist</td>
-      <td>Join the waiting list for an event.<br>Leave the waiting list for an event.</td>
-      <td>Event class, Notification class</td>
+      <td>Join the waiting list for an event.</td>
+      <td>Event class, NotificationService</td>
+      <td>Leave the waiting list for an event</td>
+      <td>Event class</td>
+      <td>Provide personal information (name, email, phone)</td>
+      <td>User class, Database class</td>
+      <td>Update profile information</td>
+      <td>User class, Database class</td>
+      <td>Upload a profile picture</td>
+      <td>ImageUploader class</td>
+      <td>Remove a profile picture</td>
+      <td>ImageUploader class</td>
+      <td>Receive notification for lottery result (win/lose)</td>
+      <td>NotificationService, Event class</td>
+      <td>Accept/decline invitation to sign up</td>
+      <td>Event class, NotificationService</td>
+      <td>View event details by scanning QR code</td>
+      <td>QRCodeScanner class, Event class</td>
+      <td>View event details by scanning QR code</td>
+      <td>QRCodeScanner class, Event class</td>
+      <td>Be identified by device</td>
+      <td>Device class</td>
+      <td>View warning before joining a geolocation-based event</td>
+      <td>GeolocationVerifier class, Event class</td>
     </tr>
     <tr>
       <td>EntrantProfileInfo</td>
