@@ -354,3 +354,53 @@
   </tbody>
 </table>
 
+<h1>Supporting Classes</h1>
+<h2>ErrorHandler Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Handle app errors and maintain smooth functionality</td>
+      <td>Event class, User class, FirebaseManager</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>FeedbackManager Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Handle user feedback (bugs, support queries)</td>
+      <td>User class, NotificationService</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>ShareManager Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Allow users to share event details and QR codes</td>
+      <td>Event class, QRCodeScanner, User class</td>
+    </tr>
+  </tbody>
+</table>
+
+
