@@ -120,4 +120,57 @@
   </tbody>
 </table>
 
+<h1>Organizer</h1>
+<h2>Organizer Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Create and manage event</td>
+      <td>Event class, QRCodeGenerator</td>
+    </tr>
+    <tr>
+      <td>Generate unique promotional QR codes for events</td>
+      <td>QRCodeGenerator, Event class</td>
+    </tr>
+    <tr>
+      <td>View list of entrants on the waiting list</td>
+      <td>Entrant class, GeolocationVerifier class</td>
+    </tr>
+    <tr>
+      <td>Enable/disable geolocation requirement for events</td>
+      <td>GeolocationVerifier class, Event class</td>
+    </tr>
+    <tr>
+      <td>Upload and update event poster</td>
+      <td>ImageUploader class, Event class</td>
+    </tr>
+    <tr>
+      <td>Send notifications to chosen entrants</td>
+      <td>NotificationService, Entrant class</td>
+    </tr>
+    <tr>
+      <td>Set system to sample attendees from waiting list</td>
+      <td>Event class, LotteryManager</td>
+    </tr>
+    <tr>
+      <td>Draw replacement applicants when cancellations occur</td>
+      <td>LotteryManager, Event class</td>
+    </tr>
+    <tr>
+      <td>View final list of selected participants</td>
+      <td>Event class</td>
+    </tr>
+    <tr>
+      <td>View cancelled participants</td>
+      <td>View cancelled participants</td>
+    </tr>
+  </tbody>
+</table>
+
 
