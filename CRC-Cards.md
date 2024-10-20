@@ -270,6 +270,14 @@
       <td>Remove facilities violating app policy</td>
       <td>Facility class</td>
     </tr>
+    <tr>
+      <td>Manage default admin (initial setup)</td>
+      <td>User class</td>
+    </tr>
+    <tr>
+      <td>Assign or revoke admin privileges to/from a user</td>
+      <td>User class</td>
+    </tr>
   </tbody>
 </table>
 
