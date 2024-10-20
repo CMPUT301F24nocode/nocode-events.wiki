@@ -173,4 +173,59 @@
   </tbody>
 </table>
 
+<h2>LotteryManager Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Handle lottery selection for events</td>
+      <td>Event class, Entrant class</td>
+    </tr>
+    <tr>
+      <td>Manage invitation statuses (accept/decline)</td>
+      <td>Event class, NotificationService</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>QRCodeScanner Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Scan QR codes to show event details</td>
+      <td>Event class</td>
+    </tr>
+    </tr>
+  </tbody>
+</table>
+
+<h2>GeolocationVerifier Class</h2>
+<table border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Responsibilities</th>
+      <th>Collaborators</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Verify the location of users for joining events</td>
+      <td>Entrant class, Device class</td>
+      <td>Provide options for enabling/disabling geolocation</td>
+      <td>Organizer class, Event class</td>
+    </tr>
+    </tr>
+  </tbody>
+</table>
 
