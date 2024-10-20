@@ -224,9 +224,10 @@
     <tr>
       <td>Verify the location of users for joining events</td>
       <td>Entrant class, Device class</td>
+    </tr>
+    <tr>
       <td>Provide options for enabling/disabling geolocation</td>
       <td>Organizer class, Event class</td>
-    </tr>
     </tr>
   </tbody>
 </table>
@@ -288,9 +289,10 @@
     <tr>
       <td>Send notifications to entrants (win/lose, event changes)</td>
       <td>Entrant class, Organizer class</td>
+    </tr>
+    <tr>
       <td>Send notifications to admins about event status</td>
       <td>Admin class, Event class</td>
-    </tr>
     </tr>
   </tbody>
 </table>
@@ -307,9 +309,10 @@
     <tr>
       <td>Store event details and waiting list in Firebase</td>
       <td>Event class, Entrant class</td>
+    </tr>
+    <tr>
       <td>Manage real-time updates for event status and attendance</td>
       <td>Event class</td>
-    </tr>
     </tr>
   </tbody>
 </table>
