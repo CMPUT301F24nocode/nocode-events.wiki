@@ -46,10 +46,6 @@
       <td>QRCodeScanner class, Event class</td>
     </tr>
     <tr>
-      <td>View event details by scanning QR code</td>
-      <td>QRCodeScanner class, Event class</td>
-    </tr>
-    <tr>
       <td>Be identified by device</td>
       <td>Device class</td>
     </tr>
