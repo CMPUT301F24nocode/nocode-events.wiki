@@ -46,6 +46,10 @@
       <td>QRCodeScanner class, Event class</td>
     </tr>
     <tr>
+      <td>Register for an event via QR code</td>
+      <td>QRCodeScanner class, Event class</td>
+    </tr>
+    <tr>
       <td>Be identified by device</td>
       <td>Device class</td>
     </tr>
@@ -207,6 +211,10 @@
     <tr>
       <td>Scan QR codes to show event details</td>
       <td>Event class</td>
+    </tr>
+    <tr>
+      <td>Register entrants for an event using QR codes</td>
+      <td>Event class, Entrant class</td>
     </tr>
     </tr>
   </tbody>
