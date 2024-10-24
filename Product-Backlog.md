@@ -192,5 +192,49 @@
       <td>US 02.06.01</td>
       <td>As an organizer, I want to view a list of all chosen entrants who are invited to apply.</td>
       <td>Low</td>
-      <td>
-
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>US 02.06.02</td>
+      <td>As an organizer, I want to see a list of all the canceled entrants.</td>
+      <td>Low</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>US 02.06.03</td>
+      <td>As an organizer, I want to see a final list of entrants who enrolled for the event.</td>
+      <td>Low</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>US 02.06.04</td>
+      <td>As an organizer, I want to cancel entrants that did not sign up for the event.</td>
+      <td>Low</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>US 03.03.01</td>
+      <td>As an administrator, I want to be able to remove images.</td>
+      <td>Low</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>US 03.04.01</td>
+      <td>As an administrator, I want to be able to browse events.</td>
+      <td>Low</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>US 03.05.01</td>
+      <td>As an administrator, I want to be able to browse profiles.</td>
+      <td>Low</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>US 03.06.01</td>
+      <td>As an administrator, I want to be able to browse images.</td>
+      <td>Low</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table>
