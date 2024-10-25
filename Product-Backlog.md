@@ -69,14 +69,14 @@
       <td>US 03.03.02</td>
       <td>As an administrator, I want to be able to remove hashed QR code data.</td>
       <td>High</td>
-      <td>6</td>
+      <td>4</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 03.07.01</td>
       <td>As an administrator, I want to remove facilities that violate app policy.</td>
       <td>High</td>
-      <td>6</td>
+      <td>4</td>
       <td>No</td>
     </tr>
     <tr>
@@ -111,49 +111,49 @@
       <td>US 01.04.01</td>
       <td>As an entrant, I want to receive a notification when chosen from the waiting list (when I "win" the lottery).</td>
       <td>Medium</td>
-      <td>4</td>
+      <td>3</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 01.04.02</td>
       <td>As an entrant, I want to receive a notification if not chosen on the app (when I "lose" the lottery).</td>
       <td>Medium</td>
-      <td>4</td>
+      <td>3</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 01.04.03</td>
       <td>As an entrant, I want to opt out of receiving notifications from organizers and admins.</td>
       <td>Medium</td>
-      <td>4</td>
+      <td>3</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 01.06.01</td>
       <td>As an entrant, I want to view event details within the app by scanning the promotional QR code.</td>
       <td>Medium</td>
-      <td>4</td>
+      <td>3</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 01.06.02</td>
       <td>As an entrant, I want to be able to sign up for an event by scanning the QR code.</td>
       <td>Medium</td>
-      <td>4</td>
+      <td>2</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 02.04.01</td>
       <td>As an organizer, I want to upload an event poster to provide visual information to entrants.</td>
       <td>Medium</td>
-      <td>4</td>
+      <td>2</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 02.05.01</td>
       <td>As an organizer, I want to send a notification to chosen entrants to sign up for events.</td>
       <td>Medium</td>
-      <td>4</td>
+      <td>2</td>
       <td>No</td>
     </tr>
     <tr>
