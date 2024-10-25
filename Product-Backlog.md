@@ -139,35 +139,35 @@
       <td>US 01.06.02</td>
       <td>As an entrant, I want to be able to sign up for an event by scanning the QR code.</td>
       <td>Medium</td>
-      <td>2</td>
+      <td>3</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 02.04.01</td>
       <td>As an organizer, I want to upload an event poster to provide visual information to entrants.</td>
       <td>Medium</td>
-      <td>2</td>
+      <td>3</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 02.05.01</td>
       <td>As an organizer, I want to send a notification to chosen entrants to sign up for events.</td>
       <td>Medium</td>
-      <td>2</td>
+      <td>3</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 02.07.01</td>
       <td>As an organizer, I want to send notifications to all entrants on the waiting list.</td>
       <td>Medium</td>
-      <td>4</td>
+      <td>3</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 02.07.03</td>
       <td>As an organizer, I want to send a notification to all canceled entrants.</td>
       <td>Medium</td>
-      <td>4</td>
+      <td>2</td>
       <td>No</td>
     </tr>
     <tr>
@@ -188,14 +188,14 @@
       <td>US 01.03.02</td>
       <td>As an entrant, I want to remove a profile picture if needed.</td>
       <td>Low</td>
-      <td>2</td>
+      <td>1</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 01.05.03</td>
       <td>As an entrant, I want to be able to decline an invitation when chosen to participate in an event.</td>
       <td>Low</td>
-      <td>2</td>
+      <td>1</td>
       <td>No</td>
     </tr>
     <tr>
