@@ -41,28 +41,28 @@
       <td>US 02.05.02</td>
       <td>As an organizer, I want to set the system to sample a specified number of attendees to register for the event.</td>
       <td>High</td>
-      <td>6</td>
+      <td>5</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 02.05.03</td>
       <td>As an organizer, I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.</td>
       <td>High</td>
-      <td>6</td>
+      <td>5</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 03.01.01</td>
       <td>As an administrator, I want to be able to remove events.</td>
       <td>High</td>
-      <td>6</td>
+      <td>5</td>
       <td>No</td>
     </tr>
     <tr>
       <td>US 03.02.01</td>
       <td>As an administrator, I want to be able to remove profiles.</td>
       <td>High</td>
-      <td>6</td>
+      <td>5</td>
       <td>No</td>
     </tr>
     <tr>
