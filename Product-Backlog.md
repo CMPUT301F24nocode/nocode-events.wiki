@@ -56,10 +56,17 @@
       <td>High</td>
       <td>6</td>
     </tr>
+<tr>
+      <td>US 03.07.01</td>
+      <td>As an administrator, I want to remove facilities that violate app policy</td>
+      <td>High</td>
+      <td>6</td>
+    </tr>
     <tr>
       <td>US 01.03.03</td>
-      <td>As an entrant, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet</td>
-      <td>Medium</td>
+      <td>As an entrant, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile 
+      image yet</td>
+      <td>High</td>
       <td>5</td>
     </tr>
     <tr>
@@ -83,43 +90,43 @@
     <tr>
       <td>US 02.01.02</td>
       <td>As an organizer, I want to store hash data of the generated QR code in my database</td>
-      <td>Medium</td>
+      <td>High</td>
       <td>5</td>
     </tr>
     <tr>
       <td>US 02.02.03</td>
       <td>As an organizer, I want to enable or disable the geolocation requirement for my event</td>
-      <td>Medium</td>
+      <td>High</td>
       <td>5</td>
     </tr>
     <tr>
       <td>US 02.03.01</td>
       <td>As an organizer, I want to optionally limit the number of entrants who can join my waiting list</td>
-      <td>Medium</td>
+      <td>High</td>
       <td>5</td>
     </tr>
     <tr>
       <td>US 02.06.04</td>
       <td>As an organizer, I want to cancel entrants that did not sign up for the event</td>
-      <td>Medium</td>
+      <td>High</td>
       <td>5</td>
     </tr>
     <tr>
       <td>US 03.01.01</td>
       <td>As an administrator, I want to be able to remove events</td>
-      <td>Medium</td>
+      <td>High</td>
       <td>5</td>
     </tr>
     <tr>
       <td>US 03.02.01</td>
       <td>As an administrator, I want to be able to remove profiles</td>
-      <td>Medium</td>
+      <td>High</td>
       <td>5</td>
     </tr>
     <tr>
       <td>US 03.03.02</td>
       <td>As an administrator, I want to be able to remove hashed QR code data</td>
-      <td>Medium</td>
+      <td>High</td>
       <td>5</td>
     </tr>
     <tr>
@@ -131,7 +138,7 @@
     <tr>
       <td>US 01.02.02</td>
       <td>As an entrant, I want to update information such as name, email, and contact information on my profile</td>
-      <td>Low</td>
+      <td>Medium</td>
       <td>3</td>
     </tr>
     <tr>
@@ -167,7 +174,7 @@
     <tr>
       <td>US 02.02.01</td>
       <td>As an organizer, I want to view the list of entrants who joined my event waiting list</td>
-      <td>Low</td>
+      <td>Medium</td>
       <td>3</td>
     </tr>
     <tr>
@@ -185,43 +192,43 @@
     <tr>
       <td>US 02.06.01</td>
       <td>As an organizer, I want to view a list of all chosen entrants who are invited to apply</td>
-      <td>Low</td>
+      <td>Medium</td>
       <td>3</td>
     </tr>
     <tr>
       <td>US 02.06.03</td>
       <td>As an organizer, I want to see a final list of entrants who enrolled for the event</td>
-      <td>Low</td>
+      <td>Medium</td>
       <td>3</td>
     </tr>
     <tr>
       <td>US 03.03.01</td>
       <td>As an administrator, I want to be able to remove images</td>
-      <td>Low</td>
+      <td>Medium</td>
       <td>3</td>
     </tr>
     <tr>
       <td>US 03.04.01</td>
       <td>As an administrator, I want to be able to browse events</td>
-      <td>Low</td>
+      <td>Medium</td>
       <td>3</td>
     </tr>
     <tr>
       <td>US 03.05.01</td>
       <td>As an administrator, I want to be able to browse profiles</td>
-      <td>Low</td>
+      <td>Medium</td>
       <td>3</td>
     </tr>
     <tr>
       <td>US 03.06.01</td>
       <td>As an administrator, I want to be able to browse images</td>
-      <td>Low</td>
+      <td>Medium</td>
       <td>3</td>
     </tr>
     <tr>
       <td>US 01.01.02</td>
       <td>As an entrant, I want to leave the waiting list for a specific event</td>
-      <td>Medium</td>
+      <td>Low</td>
       <td>2</td>
     </tr>
     <tr>
@@ -233,7 +240,7 @@
     <tr>
       <td>US 01.03.02</td>
       <td>As an entrant, I want to remove a profile picture if needed</td>
-      <td>Medium</td>
+      <td>Low</td>
       <td>2</td>
     </tr>
     <tr>
@@ -241,12 +248,6 @@
       <td>As an organizer, I want to see a list of all the canceled entrants</td>
       <td>Low</td>
       <td>2</td>
-    </tr>
-    <tr>
-      <td>US 03.07.01</td>
-      <td>As an administrator, I want to remove facilities that violate app policy</td>
-      <td>High</td>
-      <td>6</td>
     </tr>
   </tbody>
 </table>
