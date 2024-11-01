@@ -51,7 +51,19 @@
       <td>6</td>
     </tr>
     <tr>
-      <td>US 02.07.01-02.07.03</td>
+      <td>US 02.07.01</td>
+      <td>As an organizer, I want to send notifications to entrants on the waiting list, selected entrants, and canceled entrants</td>
+      <td>High</td>
+      <td>6</td>
+    </tr>
+<tr>
+      <td>US 02.07.02</td>
+      <td>As an organizer, I want to create and manage my facility profile.</td>
+      <td>High</td>
+      <td>6</td>
+    </tr>
+<tr>
+      <td>US 02.07.03</td>
       <td>As an organizer, I want to send notifications to entrants on the waiting list, selected entrants, and canceled entrants</td>
       <td>High</td>
       <td>6</td>
